@@ -15,4 +15,4 @@
 
 ## API Guide
 * [Version 1](https://github.com/Zicore/CrossoutMarket/wiki/API-v1#api-version-1)
-* Version 2
+* [Version 2](https://github.com/Zicore/CrossoutMarket/wiki/API-v2#api-version-2)
